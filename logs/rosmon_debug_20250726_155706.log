@@ -1,0 +1,8 @@
+2025-07-26 15:57:06,564 - MainThread - INFO - <module>:1033 - Starting rosmon-enhanced script runner
+2025-07-26 15:57:06,620 - MainThread - INFO - __init__:766 - Initializing ScriptRunnerApp
+2025-07-26 15:57:06,642 - MainThread - WARNING - check_ros_environment:58 - Missing ROS environment variables: ['ROS_MASTER_URI', 'ROS_DISTRO']
+2025-07-26 15:57:06,688 - MainThread - WARNING - check_ros_environment:58 - Missing ROS environment variables: ['ROS_MASTER_URI', 'ROS_DISTRO']
+2025-07-26 15:57:19,839 - MainThread - INFO - __init__:425 - Creating console tab for 2
+2025-07-26 15:57:20,772 - ScriptExecutor-2 - INFO - _execute_normal_script:397 - Executing normal script: /home/hmzc/shell_monitor/scripts/2.sh
+2025-07-26 15:58:17,438 - MainThread - INFO - cleanup_and_exit:813 - Starting cleanup and exit
+2025-07-26 15:58:17,444 - MainThread - INFO - destroy:498 - Destroying console tab for 2

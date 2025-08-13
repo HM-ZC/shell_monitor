@@ -1,0 +1,12 @@
+[
+    {
+        "name": "1",
+        "script": "scripts/1.sh",
+        "color": "#761117"
+    },
+    {
+        "name": "2",
+        "script": "scripts/2.sh",
+        "color": ""
+    }
+]
